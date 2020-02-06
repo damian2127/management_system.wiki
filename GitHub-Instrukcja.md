@@ -1,5 +1,4 @@
-# TL;DR
-
+Pseudo kod
 1. Zaczynamy od `git pull`.
 2. Nastepnie `git branch`.
 3. Jeżeli nie jesteśmy na swojej gałęzi to `git checkout <twoj_branch>` 
