@@ -1,1 +1,0 @@
-Zadania do wykonania były przydzielane 
